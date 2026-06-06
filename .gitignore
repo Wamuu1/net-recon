@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+build/
+dist/
+*.egg-info/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Local files
+.env
+.env.*
+*.pcap
+*.pcapng
+topology.json
+
+# Editors and OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
